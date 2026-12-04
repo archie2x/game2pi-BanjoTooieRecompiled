@@ -1,0 +1,32 @@
+# Banjo-Tooie in Pegasus. make install copies this to game2pi's Pegasus
+# metafiles as "Banjo-Tooie.metadata.pegasus.txt". The art in media/Banjo-Tooie/
+# there was copied from the ES-DE scrape once; art of our own in art/ (Pegasus
+# names) replaces it. The collection line puts the game in GAMES (its launch
+# line is set in game2pi.metadata.pegasus.txt). Lists are one item per line.
+
+collection: GAMES
+
+game: Banjo-Tooie
+file: /srv/GAMES/Banjo-Tooie.game/Banjo-Tooie.game
+developer: Rareware
+publisher: Nintendo
+genre: Action / Adventure
+players: 1-4
+release: 2001-04-12
+rating: 90%
+description: After two years under the rock, Gruntilda is finally set free from her death bed by her two sisters. As nothing but a skeleton, Grunty and her sisters plan a way of curing her looks by sucking the life out of the land so as to restore her body to its old self. On hearing this news, our two champs Banjo and Kazooie with the aid of Mumbo set out to stop the evil plan and seek revenge for the passing away of Bottles the mole.
+  .
+  In this sequel to Banjo-Kazooie, you can play as the two main characters (as well as Mumbo) just like before, although they can now separate, helping them get to even harder areas of the land. You must collect jiggies to open new areas (much like the original) as well as learn 40 new moves to help you get along.
+  .
+  And much like another Rareware title, Donkey Kong 64, you can play four-player minigames that range from first-person shooters, bumper cars, battle for points, etc..
+assets.boxFront: media/Banjo-Tooie/boxFront.png
+assets.boxBack: media/Banjo-Tooie/boxBack.png
+assets.logo: media/Banjo-Tooie/logo.png
+assets.screenshot: media/Banjo-Tooie/screenshot.png
+assets.titlescreen: media/Banjo-Tooie/titlescreen.png
+assets.background: media/Banjo-Tooie/background.jpg
+assets.disc: media/Banjo-Tooie/disc.png
+assets.video: media/Banjo-Tooie/video.mp4
+tags:
+  platformer
+  banjo

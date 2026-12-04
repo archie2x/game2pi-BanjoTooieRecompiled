@@ -1,0 +1,9 @@
+# Banjo-Tooie's manual for the game2pi theme's Manual button: a game of the
+# MANUALS collection (set up in manuals.metadata.pegasus.txt), matched to the
+# game by x-for. Kept in its own file so it is not also added to GAMES.
+
+collection: MANUALS
+
+game: Banjo-Tooie (manual)
+file: media/Banjo-Tooie/manual.pdf
+x-for: Banjo-Tooie
