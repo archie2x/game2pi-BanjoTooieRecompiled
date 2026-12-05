@@ -28,5 +28,5 @@ assets.background: media/Banjo-Tooie/background.jpg
 assets.disc: media/Banjo-Tooie/disc.png
 assets.video: media/Banjo-Tooie/video.mp4
 tags:
-  platformer
   banjo
+  platformer
